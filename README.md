@@ -4,9 +4,9 @@ I'm an M.S. Computational Science student at Brigham Young University (graduatin
 
 **Right now:** Full Stack Engineer Intern at Pattern, working on a TypeScript/PostgreSQL API, multi-tenant access control, and LLM agent tools over MCP.
 
-**Portfolio:** [ssc2026.me/wei_portfolio →](https://ssc2026.me/wei_portfolio/), my work, projects and research on one page.
+**Portfolio:** [chaolin99.github.io/wei_portfolio →](https://chaolin99.github.io/wei_portfolio/), my work, projects and research on one page.
 
-**Stories from production:** [How I work through hard problems →](https://ssc2026.me/wei_portfolio/stories.html), the real bugs and fixes behind my resume, including the times I got it wrong.
+**Stories from production:** [How I work through hard problems →](https://chaolin99.github.io/wei_portfolio/stories.html), the real bugs and fixes behind my resume, including the times I got it wrong.
 
 **Research:** how large language models behave across cultures, in BYU's Social Technology & Privacy Lab. Co-author of a peer-reviewed review in *JAMIA Open* (2025).
 
@@ -20,4 +20,4 @@ I'm an M.S. Computational Science student at Brigham Young University (graduatin
 
 Python · TypeScript · SQL · PostgreSQL · AWS · Docker · Terraform · PyTorch
 
-[Portfolio](https://ssc2026.me/wei_portfolio/) · [Stories](https://ssc2026.me/wei_portfolio/stories.html) · [LinkedIn](https://linkedin.com/in/wei-cheng-chao)
+[Portfolio](https://chaolin99.github.io/wei_portfolio/) · [Stories](https://chaolin99.github.io/wei_portfolio/stories.html) · [LinkedIn](https://linkedin.com/in/wei-cheng-chao)
