@@ -56,7 +56,7 @@ research:
 
 <hr>
 
-## ⚡ Activity
+##  Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=CHAOLIN99&theme=transparent&hide_border=true&border_radius=10" alt="Wei's GitHub contribution streak" />
