@@ -16,15 +16,15 @@
 
 I'm an **M.S. Computational Science** student at **Brigham Young University** (graduating April 2027). I like finding the real cause of a problem, then fixing it carefully so the people who depend on the system aren't hurt.
 
-- 🧭 **Portfolio:** [chaolin99.github.io/wei_portfolio →](https://chaolin99.github.io/wei_portfolio/), my work, projects and research on one page.
-- 🛠️ **Stories from production:** [How I work through hard problems →](https://chaolin99.github.io/wei_portfolio/stories.html), the real bugs and fixes behind my resume, including the times I got it wrong.
-- 💬 **Ask me about:** Python, TypeScript, PostgreSQL, ML model evaluation, or anything [here](https://github.com/CHAOLIN99/CHAOLIN99/issues).
+-  **Portfolio:** [chaolin99.github.io/wei_portfolio →](https://chaolin99.github.io/wei_portfolio/), my work, projects and research on one page.
+-  **Stories from production:** [How I work through hard problems →](https://chaolin99.github.io/wei_portfolio/stories.html), the real bugs and fixes behind my resume, including the times I got it wrong.
+-  **Ask me about:** Python, TypeScript, PostgreSQL, ML model evaluation, or anything [here](https://github.com/CHAOLIN99/CHAOLIN99/issues).
 
 <br clear="right" />
 
 <hr>
 
-## 👨‍💻 About Me
+##  About Me
 
 ```yaml
 name: Wei Cheng Chao
@@ -38,7 +38,7 @@ research:
   publication: Co-author, peer-reviewed review in JAMIA Open (2025)
 ```
 
-## 🚀 Projects
+##  Projects
 
 | Project | What it does |
 | --- | --- |
@@ -46,7 +46,7 @@ research:
 | [**Cross-Cultural Communication Evaluation**](https://github.com/CHAOLIN99/cross_cultural_communication_senario_evaluation) | A neural probe on GPT-2 embeddings that detects cross-cultural norm violations (F1 0.85). |
 | [**Face Studio**](https://github.com/CHAOLIN99/face_reco) | Local face counting and recognition with a Flask web UI and command-line tools. |
 
-## 🛠️ Languages and Tools
+##  Languages and Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,postgres,aws,docker,terraform,pytorch&perline=7" alt="Python, TypeScript, PostgreSQL, AWS, Docker, Terraform, PyTorch" />
