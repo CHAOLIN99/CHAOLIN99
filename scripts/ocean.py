@@ -29,9 +29,10 @@ LEVELS = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH
 # Palette: #086288 deep, #4D8DBA steel, #97D7FF sky, #FFEFC4 cream
 THEMES = {
     "light": {
-        "cells": ["#e3f3fc", "#97D7FF", "#4D8DBA", "#086288", "#05405a"],
-        "sea_back": "#d6eefb",
-        "sea_front": "#bfe4f8",
+        # (color, opacity) per level: calm water to big swell
+        "cells": [("#97D7FF", .35), ("#FFEFC4", 1), ("#97D7FF", 1), ("#4D8DBA", 1), ("#086288", 1)],
+        "sea_back": ("#97D7FF", .22),
+        "sea_front": ("#97D7FF", .3),
         "text": "#086288",
         "muted": "#4D8DBA",
         "board": "#FFEFC4",
@@ -40,9 +41,9 @@ THEMES = {
         "foam": "#4D8DBA",
     },
     "dark": {
-        "cells": ["#1f4f68", "#086288", "#4D8DBA", "#97D7FF", "#FFEFC4"],
-        "sea_back": "#0d2a38",
-        "sea_front": "#0f3446",
+        "cells": [("#4D8DBA", .3), ("#086288", 1), ("#4D8DBA", 1), ("#97D7FF", 1), ("#FFEFC4", 1)],
+        "sea_back": ("#086288", .3),
+        "sea_front": ("#086288", .45),
         "text": "#97D7FF",
         "muted": "#4D8DBA",
         "board": "#FFEFC4",
@@ -154,8 +155,8 @@ text {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, A
     sea_top = TOP - 12
     out.append(f'<clipPath id="sea"><rect x="0" y="0" width="{width}" height="{height}" rx="14"/></clipPath>')
     out.append('<g clip-path="url(#sea)">')
-    out.append(f'<path class="drift slow" fill="{t["sea_back"]}" d="{wave_path(width, sea_top, 5, 80)}"/>')
-    out.append(f'<path class="drift" fill="{t["sea_front"]}" opacity=".75" d="{wave_path(width, sea_top + 8, 4, 80)}"/>')
+    out.append(f'<path class="drift slow" fill="{t["sea_back"][0]}" fill-opacity="{t["sea_back"][1]}" d="{wave_path(width, sea_top, 5, 80)}"/>')
+    out.append(f'<path class="drift" fill="{t["sea_front"][0]}" fill-opacity="{t["sea_front"][1]}" d="{wave_path(width, sea_top + 8, 4, 80)}"/>')
     out.append("</g>")
 
     # Month labels
@@ -185,7 +186,7 @@ text {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, A
             n = day["contributionCount"]
             label = f'{n} contribution{"s" if n != 1 else ""} on {day["date"]}'
             out.append(
-                f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="3" fill="{t["cells"][level]}">'
+                f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="3" fill="{t["cells"][level][0]}" fill-opacity="{t["cells"][level][1]}">'
                 f"<title>{label}</title></rect>"
             )
         out.append("</g>")
@@ -206,8 +207,10 @@ text {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, A
     # Legend
     ly = TOP + grid_h + 30
     out.append(f'<text x="{LEFT}" y="{ly + 9}" font-size="11" fill="{t["muted"]}">Calm</text>')
-    for i, color in enumerate(t["cells"]):
-        out.append(f'<rect x="{LEFT + 34 + i * 15}" y="{ly}" width="{CELL}" height="{CELL}" rx="3" fill="{color}"/>')
+    for i, (color, alpha) in enumerate(t["cells"]):
+        out.append(
+            f'<rect x="{LEFT + 34 + i * 15}" y="{ly}" width="{CELL}" height="{CELL}" rx="3" fill="{color}" fill-opacity="{alpha}"/>'
+        )
     out.append(f'<text x="{LEFT + 34 + 5 * 15 + 4}" y="{ly + 9}" font-size="11" fill="{t["muted"]}">Big swell</text>')
     out.append(
         f'<text x="{width - LEFT}" y="{ly + 9}" font-size="11" text-anchor="end" fill="{t["muted"]}">'
