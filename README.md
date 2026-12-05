@@ -1,23 +1,59 @@
-## Hi, I'm Wei Cheng Chao
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=36&center=true&vCenter=true&width=640&height=60&color=4493F8&duration=3500&pause=800&lines=Hi%2C+I'm+Wei+Cheng+Chao+%F0%9F%91%8B;Full-stack+%2B+ML+engineer;I+find+the+real+cause%2C+then+fix+it+carefully" alt="Hi, I'm Wei Cheng Chao" />
+</p>
 
-I'm an M.S. Computational Science student at Brigham Young University (graduating April 2027). I like finding the real cause of a problem, then fixing it carefully so the people who depend on the system aren't hurt.
+<p align="center">
+  <a href="https://chaolin99.github.io/wei_portfolio/"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://chaolin99.github.io/wei_portfolio/stories.html"><img src="https://img.shields.io/badge/Stories_from_production-24292F?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Stories from production" /></a>
+  <a href="https://linkedin.com/in/wei-cheng-chao"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAzLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
+</p>
 
-**Right now:** Full Stack Engineer Intern at Pattern, working on a TypeScript/PostgreSQL API, multi-tenant access control, and LLM agent tools over MCP.
+<img align="right" width="260" src="assets/teamwork-cube.jpg" alt="Three figures fitting orange blocks into a grey cube, building it together" />
 
-**Portfolio:** [chaolin99.github.io/wei_portfolio →](https://chaolin99.github.io/wei_portfolio/), my work, projects and research on one page.
+I'm an **M.S. Computational Science** student at **Brigham Young University** (graduating April 2027). I like finding the real cause of a problem, then fixing it carefully so the people who depend on the system aren't hurt.
 
-**Stories from production:** [How I work through hard problems →](https://chaolin99.github.io/wei_portfolio/stories.html), the real bugs and fixes behind my resume, including the times I got it wrong.
+- 💼 **Right now:** Full Stack Engineer Intern at **Pattern**, working on a TypeScript/PostgreSQL API, multi-tenant access control, and LLM agent tools over MCP.
+- 🔬 **Research:** how large language models behave across cultures, in BYU's Social Technology & Privacy Lab. Co-author of a peer-reviewed review in *JAMIA Open* (2025).
+- 🧭 **Portfolio:** [chaolin99.github.io/wei_portfolio →](https://chaolin99.github.io/wei_portfolio/), my work, projects and research on one page.
+- 🛠️ **Stories from production:** [How I work through hard problems →](https://chaolin99.github.io/wei_portfolio/stories.html), the real bugs and fixes behind my resume, including the times I got it wrong.
+- 💬 **Ask me about:** Python, TypeScript, PostgreSQL, ML model evaluation, or anything [here](https://github.com/CHAOLIN99/CHAOLIN99/issues).
 
-**Research:** how large language models behave across cultures, in BYU's Social Technology & Privacy Lab. Co-author of a peer-reviewed review in *JAMIA Open* (2025).
+<br clear="right" />
 
-### Projects
+<hr>
 
-- [**Stock Prediction Dashboard**](https://github.com/CHAOLIN99/stock-test-2): next-day price prediction for five tech stocks, comparing classical, time-series and deep-learning models, with an offline dashboard.
-- [**Cross-Cultural Communication Evaluation**](https://github.com/CHAOLIN99/cross_cultural_communication_senario_evaluation): a neural probe on GPT-2 embeddings that detects cross-cultural norm violations (F1 0.85).
-- [**Face Studio**](https://github.com/CHAOLIN99/face_reco): local face counting and recognition with a Flask web UI and command-line tools.
+## 🚀 Projects
 
-### Tools I use
+| Project | What it does |
+| --- | --- |
+| [**Stock Prediction Dashboard**](https://github.com/CHAOLIN99/stock-test-2) | Next-day price prediction for five tech stocks, comparing classical, time-series and deep-learning models, with an offline dashboard. |
+| [**Cross-Cultural Communication Evaluation**](https://github.com/CHAOLIN99/cross_cultural_communication_senario_evaluation) | A neural probe on GPT-2 embeddings that detects cross-cultural norm violations (F1 0.85). |
+| [**Face Studio**](https://github.com/CHAOLIN99/face_reco) | Local face counting and recognition with a Flask web UI and command-line tools. |
 
-Python · TypeScript · SQL · PostgreSQL · AWS · Docker · Terraform · PyTorch
+## 🛠️ Languages and Tools
 
-[Portfolio](https://chaolin99.github.io/wei_portfolio/) · [Stories](https://chaolin99.github.io/wei_portfolio/stories.html) · [LinkedIn](https://linkedin.com/in/wei-cheng-chao)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,postgres,aws,docker,terraform,pytorch&perline=7" alt="Python, TypeScript, PostgreSQL, AWS, Docker, Terraform, PyTorch" />
+</p>
+
+<p align="center">Python · TypeScript · SQL · PostgreSQL · AWS · Docker · Terraform · PyTorch</p>
+
+<hr>
+
+## ⚡ Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=CHAOLIN99&theme=transparent&hide_border=true&border_radius=10" alt="Wei's GitHub contribution streak" />
+</p>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CHAOLIN99/CHAOLIN99/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CHAOLIN99/CHAOLIN99/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake eating Wei's GitHub contribution grid" src="https://raw.githubusercontent.com/CHAOLIN99/CHAOLIN99/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=CHAOLIN99&label=Profile%20views&color=4493F8&style=flat" alt="Profile views" />
+</p>
