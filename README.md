@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=36&center=true&vCenter=true&width=640&height=60&color=4493F8&duration=3500&pause=800&lines=Hi%2C+I'm+Wei+Cheng+Chao+%F0%9F%91%8B;Full-stack+%2B+ML+engineer;I+find+the+real+cause%2C+then+fix+it+carefully" alt="Hi, I'm Wei Cheng Chao" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:4493F8&height=170&section=header&text=Wei%20Cheng%20Chao&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20%2B%20ML%20engineer%20%C2%B7%20M.S.%20Computational%20Science%20at%20BYU&descSize=16&descAlignY=58&animation=fadeIn" alt="Wei Cheng Chao, full-stack and ML engineer" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=26&center=true&vCenter=true&width=640&height=50&color=4493F8&duration=3500&pause=800&lines=Hi+there+%F0%9F%91%8B;I+find+the+real+cause%2C+then+fix+it+carefully" alt="Hi there. I find the real cause, then fix it carefully." />
 </p>
 
 <p align="center">
@@ -12,8 +16,6 @@
 
 I'm an **M.S. Computational Science** student at **Brigham Young University** (graduating April 2027). I like finding the real cause of a problem, then fixing it carefully so the people who depend on the system aren't hurt.
 
-- 💼 **Right now:** Full Stack Engineer Intern at **Pattern**, working on a TypeScript/PostgreSQL API, multi-tenant access control, and LLM agent tools over MCP.
-- 🔬 **Research:** how large language models behave across cultures, in BYU's Social Technology & Privacy Lab. Co-author of a peer-reviewed review in *JAMIA Open* (2025).
 - 🧭 **Portfolio:** [chaolin99.github.io/wei_portfolio →](https://chaolin99.github.io/wei_portfolio/), my work, projects and research on one page.
 - 🛠️ **Stories from production:** [How I work through hard problems →](https://chaolin99.github.io/wei_portfolio/stories.html), the real bugs and fixes behind my resume, including the times I got it wrong.
 - 💬 **Ask me about:** Python, TypeScript, PostgreSQL, ML model evaluation, or anything [here](https://github.com/CHAOLIN99/CHAOLIN99/issues).
@@ -21,6 +23,20 @@ I'm an **M.S. Computational Science** student at **Brigham Young University** (g
 <br clear="right" />
 
 <hr>
+
+## 👨‍💻 About Me
+
+```yaml
+name: Wei Cheng Chao
+education: M.S. Computational Science, Brigham Young University (graduating 04/2027)
+right_now:
+  role: Full Stack Engineer Intern @ Pattern
+  work: [TypeScript/PostgreSQL API, multi-tenant access control, LLM agent tools over MCP]
+research:
+  lab: BYU Social Technology & Privacy Lab
+  topic: How large language models behave across cultures
+  publication: Co-author, peer-reviewed review in JAMIA Open (2025)
+```
 
 ## 🚀 Projects
 
@@ -56,4 +72,8 @@ I'm an **M.S. Computational Science** student at **Brigham Young University** (g
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=CHAOLIN99&label=Profile%20views&color=4493F8&style=flat" alt="Profile views" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4493F8,100:0A66C2&height=110&section=footer" alt="" />
 </p>
