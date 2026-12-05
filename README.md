@@ -63,7 +63,7 @@ How large language models behave across cultures, in BYU's Social Technology & P
 
 | Project | What it does |
 | :--- | :--- |
-| [**Stock Prediction Dashboard**](https://github.com/CHAOLIN99/stock-test-2) | Next-day price prediction for five tech stocks, comparing classical, time-series and deep-learning models, with an offline dashboard. |
+| [**Stock Prediction Dashboard**](https://github.com/CHAOLIN99/market-forecasting-lab) | Next-day price prediction for five tech stocks, comparing classical, time-series and deep-learning models, with an offline dashboard. |
 | [**Cross-Cultural Communication Evaluation**](https://github.com/CHAOLIN99/cross_cultural_communication_senario_evaluation) | A neural probe on GPT-2 embeddings that detects cross-cultural norm violations (F1 0.85). |
 | [**Face Studio**](https://github.com/CHAOLIN99/face_reco) | Local face counting and recognition with a Flask web UI and command-line tools. |
 
