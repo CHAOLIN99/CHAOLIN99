@@ -1,79 +1,92 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:086288,50:4D8DBA,100:97D7FF&height=170&section=header&text=Wei%20Cheng%20Chao&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20%2B%20ML%20engineer%20%C2%B7%20M.S.%20Computational%20Science%20at%20BYU&descSize=16&descAlignY=58&animation=fadeIn" alt="Wei Cheng Chao, full-stack and ML engineer" />
+  <img width="100%" src="assets/banner-wave.jpg" alt="Aloha, I'm Wei Cheng Chao. Full stack engineer who finds the real cause, then fixes it carefully. A surfer rides a large blue wave." />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Inter&weight=600&size=26&center=true&vCenter=true&width=640&height=50&color=4D8DBA&duration=3500&pause=800&lines=Hi+there;I+find+the+real+cause%2C+then+fix+it+carefully" alt="Hi there. I find the real cause, then fix it carefully." />
+  <a href="https://chaolin99.github.io/wei_portfolio/"><img height="38" src="assets/link-portfolio.svg" alt="Portfolio" /></a>
+  &nbsp;
+  <a href="https://chaolin99.github.io/wei_portfolio/stories.html"><img height="38" src="assets/link-stories.svg" alt="Stories from production" /></a>
+  &nbsp;
+  <a href="https://linkedin.com/in/wei-cheng-chao"><img height="38" src="assets/link-linkedin.svg" alt="LinkedIn" /></a>
 </p>
 
-<p align="center">
-  <a href="https://chaolin99.github.io/wei_portfolio/"><img src="https://img.shields.io/badge/Portfolio-086288?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://chaolin99.github.io/wei_portfolio/stories.html"><img src="https://img.shields.io/badge/Stories_from_production-4D8DBA?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Stories from production" /></a>
-  <a href="https://linkedin.com/in/wei-cheng-chao"><img src="https://img.shields.io/badge/LinkedIn-086288?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAzLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
-</p>
+## Aloha
 
-<img align="right" width="260" src="assets/teamwork-cube.jpg" alt="Three figures fitting orange blocks into a grey cube, building it together" />
+I studied computer science at **BYU–Hawaii** in Laie, on O'ahu, and I still carry the islands with me.
 
-I'm an **M.S. Computational Science** student at **Brigham Young University** (graduating April 2027). I like finding the real cause of a problem, then fixing it carefully so the people who depend on the system aren't hurt.
+Now I'm an **M.S. Computational Science** student at **Brigham Young University** (graduating April 2027) and a **Full Stack Engineer Intern at Pattern**, working on a TypeScript/PostgreSQL API, multi-tenant access control, and LLM agent tools over MCP. I like finding the real cause of a problem, then fixing it carefully so the people who depend on the system aren't hurt.
 
-- **Portfolio:** [chaolin99.github.io/wei_portfolio →](https://chaolin99.github.io/wei_portfolio/), my work, projects and research on one page.
-- **Stories from production:** [How I work through hard problems →](https://chaolin99.github.io/wei_portfolio/stories.html), the real bugs and fixes behind my resume, including the times I got it wrong.
-- **Ask me about:** Python, TypeScript, PostgreSQL, ML model evaluation, or anything [here](https://github.com/CHAOLIN99/CHAOLIN99/issues).
+## Reading the water
 
-<br clear="right" />
+How I work, in four habits. The stories below show each one in practice.
 
-<hr>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>01 · Look at the data first</b><br />
+      Make the system tell me what's wrong before I change anything.
+    </td>
+    <td width="50%" valign="top">
+      <b>02 · Roll out in small steps</b><br />
+      Ship in pieces I can check, so a mistake stays small.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>03 · Fix it where it lives</b><br />
+      Even when that's in another team's code.
+    </td>
+    <td width="50%" valign="top">
+      <b>04 · Say when I'm wrong</b><br />
+      Own it, clean it up, and change direction.
+    </td>
+  </tr>
+</table>
 
-## About Me
+## Waves I've ridden
 
-```yaml
-name: Wei Cheng Chao
-education: M.S. Computational Science, Brigham Young University (graduating 04/2027)
-right_now:
-  role: Full Stack Engineer Intern @ Pattern
-  work: [TypeScript/PostgreSQL API, multi-tenant access control, LLM agent tools over MCP]
-research:
-  lab: BYU Social Technology & Privacy Lab
-  topic: How large language models behave across cultures
-  publication: Co-author, peer-reviewed review in JAMIA Open (2025)
-```
+Results from production, and the story behind each one.
+
+| Result | What happened |
+| :--- | :--- |
+| **35,259 → 0** failed actions | [Thousands of failures with no explanation](https://chaolin99.github.io/wei_portfolio/stories.html#failures): my first PR fixed nothing. It made the errors record their real cause, and the fix after that was small. |
+| **47 GB → 8.2 GB** live table | [A 47 GB table that was mostly never read](https://chaolin99.github.io/wei_portfolio/stories.html#table): 93% of rows were never read, so I stopped writing them and hash-partitioned the rest. |
+| **1,664 → 0** sign-in 503s | [One error message, three different bugs, three teams](https://chaolin99.github.io/wei_portfolio/stories.html#three-bugs): found by grouping gateway logs by response size. |
+| **54** skipped test gates | [A test suite that always passed](https://chaolin99.github.io/wei_portfolio/stories.html#tests): real runs take 85 seconds. The passing ones took 2 to 5. |
+| **1,738** duplicate jobs | [When the bug was mine](https://chaolin99.github.io/wei_portfolio/stories.html#my-bug): I traced it, cleaned it up, and now test for bursts. |
+
+## Research
+
+How large language models behave across cultures, in BYU's Social Technology & Privacy Lab. Co-author of a peer-reviewed scoping review in [*JAMIA Open* (2025)](https://academic.oup.com/jamiaopen/article/8/4/ooaf025/8206323).
 
 ## Projects
 
 | Project | What it does |
-| --- | --- |
+| :--- | :--- |
 | [**Stock Prediction Dashboard**](https://github.com/CHAOLIN99/stock-test-2) | Next-day price prediction for five tech stocks, comparing classical, time-series and deep-learning models, with an offline dashboard. |
 | [**Cross-Cultural Communication Evaluation**](https://github.com/CHAOLIN99/cross_cultural_communication_senario_evaluation) | A neural probe on GPT-2 embeddings that detects cross-cultural norm violations (F1 0.85). |
 | [**Face Studio**](https://github.com/CHAOLIN99/face_reco) | Local face counting and recognition with a Flask web UI and command-line tools. |
 
-## Languages and Tools
+## Toolkit
+
+<table>
+  <tr><td><b>Languages</b></td><td>Python · TypeScript/JavaScript · SQL · Swift · Kotlin</td></tr>
+  <tr><td><b>AI &amp; ML</b></td><td>LLM agents over MCP · LLM evaluation · prompt engineering · PyTorch</td></tr>
+  <tr><td><b>Cloud &amp; infra</b></td><td>AWS · Docker · Terraform · PostgreSQL · REST/GraphQL APIs · CI/CD · Datadog · Git</td></tr>
+</table>
+
+## Tide chart
+
+My contributions for the last year, drawn as an ocean. Each column is a week; a swell rolls across them and a surfer rides the crest.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,postgres,aws,docker,terraform,pytorch&perline=7" alt="Python, TypeScript, PostgreSQL, AWS, Docker, Terraform, PyTorch" />
-</p>
-
-<p align="center">Python · TypeScript · SQL · PostgreSQL · AWS · Docker · Terraform · PyTorch</p>
-
-<hr>
-
-## Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=CHAOLIN99&theme=transparent&hide_border=true&border_radius=10&ring=4D8DBA&fire=086288&currStreakNum=4D8DBA&sideNums=4D8DBA&currStreakLabel=4D8DBA&sideLabels=4D8DBA&dates=97D7FF&stroke=97D7FF" alt="Wei's GitHub contribution streak" />
-</p>
-
-<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CHAOLIN99/CHAOLIN99/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CHAOLIN99/CHAOLIN99/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake eating Wei's GitHub contribution grid" src="https://raw.githubusercontent.com/CHAOLIN99/CHAOLIN99/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CHAOLIN99/CHAOLIN99/output/ocean-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CHAOLIN99/CHAOLIN99/output/ocean-light.svg" />
+    <img alt="Wei's contributions for the last year, drawn as an ocean swell with a surfer riding the crest" src="https://raw.githubusercontent.com/CHAOLIN99/CHAOLIN99/output/ocean-light.svg" />
   </picture>
-</div>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=CHAOLIN99&label=Profile%20views&color=4D8DBA&style=flat" alt="Profile views" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:97D7FF,50:4D8DBA,100:086288&height=110&section=footer" alt="" />
+  <img width="100%" src="assets/footer-swell.svg" alt="Ocean swells. Mahalo for stopping by." />
 </p>

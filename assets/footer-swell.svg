@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="Ocean swells">
+<style>
+.w { animation: drift linear infinite; }
+.a { animation-duration: 44s; } .b { animation-duration: 30s; } .c { animation-duration: 20s; }
+@keyframes drift { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
+@media (prefers-reduced-motion: reduce) { .w { animation: none; } }
+</style>
+<path class="w a" fill="#97D7FF" opacity=".55" d="M0 58 Q75.0 44 150 58 Q225.0 72 300 58 Q375.0 44 450 58 Q525.0 72 600 58 Q675.0 44 750 58 Q825.0 72 900 58 Q975.0 44 1050 58 Q1125.0 72 1200 58 Q1275.0 44 1350 58 Q1425.0 72 1500 58 Q1575.0 44 1650 58 Q1725.0 72 1800 58 Q1875.0 44 1950 58 Q2025.0 72 2100 58 Q2175.0 44 2250 58 Q2325.0 72 2400 58 V140 H0 Z"/>
+<path class="w b" fill="#4D8DBA" opacity=".75" d="M0 82 Q60.0 71 120 82 Q180.0 93 240 82 Q300.0 71 360 82 Q420.0 93 480 82 Q540.0 71 600 82 Q660.0 93 720 82 Q780.0 71 840 82 Q900.0 93 960 82 Q1020.0 71 1080 82 Q1140.0 93 1200 82 Q1260.0 71 1320 82 Q1380.0 93 1440 82 Q1500.0 71 1560 82 Q1620.0 93 1680 82 Q1740.0 71 1800 82 Q1860.0 93 1920 82 Q1980.0 71 2040 82 Q2100.0 93 2160 82 Q2220.0 71 2280 82 Q2340.0 93 2400 82 V140 H0 Z"/>
+<path class="w c" fill="#086288" d="M0 104 Q50.0 96 100 104 Q150.0 112 200 104 Q250.0 96 300 104 Q350.0 112 400 104 Q450.0 96 500 104 Q550.0 112 600 104 Q650.0 96 700 104 Q750.0 112 800 104 Q850.0 96 900 104 Q950.0 112 1000 104 Q1050.0 96 1100 104 Q1150.0 112 1200 104 Q1250.0 96 1300 104 Q1350.0 112 1400 104 Q1450.0 96 1500 104 Q1550.0 112 1600 104 Q1650.0 96 1700 104 Q1750.0 112 1800 104 Q1850.0 96 1900 104 Q1950.0 112 2000 104 Q2050.0 96 2100 104 Q2150.0 112 2200 104 Q2250.0 96 2300 104 Q2350.0 112 2400 104 V140 H0 Z"/>
+<text x="600" y="130" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#FFEFC4">Mahalo for stopping by</text>
+</svg>
