@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="assets/banner-wave.jpg" alt="Aloha, I'm Wei Cheng Chao. Full stack engineer who finds the real cause, then fixes it carefully. A surfer rides a large blue wave." />
+  <img width="100%" src="assets/banner-aloha.jpg" alt="Aloha, I'm Wei Cheng Chao. Full stack engineer who finds the real cause, then fixes it carefully. A surfer rides a large blue wave." />
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 I studied computer science at **BYU–Hawaii** in Laie, on O'ahu, and I still carry the islands with me.
 
-Now I'm an **M.S. Computational Science** student at **Brigham Young University** (graduating April 2027) and a **Full Stack Engineer Intern at Pattern**, working on a TypeScript/PostgreSQL API, multi-tenant access control, and LLM agent tools over MCP. I like finding the real cause of a problem, then fixing it carefully so the people who depend on the system aren't hurt.
+Now I'm an **M.S. Computer Science** student at **Brigham Young University** (graduating April 2027) and a **Full Stack Engineer Intern at Pattern**, working on a TypeScript/PostgreSQL API, multi-tenant access control, and LLM agent tools over MCP. I like finding the real cause of a problem, then fixing it carefully so the people who depend on the system aren't hurt.
 
 ## Reading the water
 
