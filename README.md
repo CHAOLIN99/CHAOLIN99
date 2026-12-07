@@ -63,8 +63,8 @@ How large language models behave across cultures, in BYU's Social Technology & P
 
 | Project | What it does |
 | :--- | :--- |
-| [**Lantern Floating Hawaiʻi**]([https://github.com/CHAOLIN99/lantern-floating-hawaii](https://chaolin99.github.io/lantern-floating-hawaii/)) | A sunset ocean with 200 floating paper lanterns, modeled on the Memorial Day ceremony at Ala Moana Beach. C++17 / OpenGL 4.1 with Gerstner waves, particle fire and smoke, GPU ripples and HDR bloom, built without image textures. |
-| [**Stock Prediction Dashboard**]([https://github.com/CHAOLIN99/market-forecasting-lab](https://chaolin99.github.io/market-forecasting-lab/)) | Next-day price prediction for five tech stocks, comparing classical, time-series and deep-learning models, with an offline dashboard. |
+| [**Lantern Floating Hawaiʻi**](https://chaolin99.github.io/lantern-floating-hawaii) | A sunset ocean with 200 floating paper lanterns, modeled on the Memorial Day ceremony at Ala Moana Beach. C++17 / OpenGL 4.1 with Gerstner waves, particle fire and smoke, GPU ripples and HDR bloom, built without image textures. |
+| [**Stock Prediction Dashboard**](https://chaolin99.github.io/market-forecasting-lab)) | Next-day price prediction for five tech stocks, comparing classical, time-series and deep-learning models, with an offline dashboard. |
 | [**Cross-Cultural Communication Evaluation**](https://github.com/CHAOLIN99/cross_cultural_communication_senario_evaluation) | A neural probe on GPT-2 embeddings that detects cross-cultural norm violations (F1 0.85). |
 | [**Face Studio**](https://github.com/CHAOLIN99/face_reco) | Local face counting and recognition with a Flask web UI and command-line tools. |
 
