@@ -91,3 +91,5 @@ My contributions for the last year, drawn as an ocean. Each column is a week; a 
 <p align="center">
   <img width="100%" src="assets/footer-swell.svg" alt="Ocean swells. Mahalo for stopping by." />
 </p>
+
+<!-- License: scripts/ is MIT (see LICENSE). Text and images are © Wei Cheng Chao, all rights reserved. -->
