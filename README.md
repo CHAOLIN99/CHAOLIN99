@@ -49,11 +49,11 @@ Results from production, and the story behind each one.
 
 | Result | What happened |
 | :--- | :--- |
-| **35,259 → 0** failed actions | [Thousands of failures with no explanation](https://chaolin99.github.io/wei_portfolio/stories.html#failures): my first PR fixed nothing. It made the errors record their real cause, and the fix after that was small. |
-| **47 GB → 8.2 GB** live table | [A 47 GB table that was mostly never read](https://chaolin99.github.io/wei_portfolio/stories.html#table): 93% of rows were never read, so I stopped writing them and hash-partitioned the rest. |
-| **1,664 → 0** sign-in 503s | [One error message, three different bugs, three teams](https://chaolin99.github.io/wei_portfolio/stories.html#three-bugs): found by grouping gateway logs by response size. |
-| **54** skipped test gates | [A test suite that always passed](https://chaolin99.github.io/wei_portfolio/stories.html#tests): real runs take 85 seconds. The passing ones took 2 to 5. |
-| **1,738** duplicate jobs | [When the bug was mine](https://chaolin99.github.io/wei_portfolio/stories.html#my-bug): I traced it, cleaned it up, and now test for bursts. |
+| **85% → 0** failed actions | [Thousands of failures with no explanation](https://chaolin99.github.io/wei_portfolio/stories.html#failures): my first PR fixed nothing. It made the errors record their real cause, and the fix after that was small. |
+| **83% smaller** live table | [A big table that was mostly never read](https://chaolin99.github.io/wei_portfolio/stories.html#table): about 93% of rows were never read, so I stopped writing them and hash-partitioned the rest. |
+| **100%** of sign-in errors fixed | [One error message, three different bugs, three teams](https://chaolin99.github.io/wei_portfolio/stories.html#three-bugs): found by grouping gateway logs by response size. |
+| **100%** of deploys run the test gate | [A test suite that always passed](https://chaolin99.github.io/wei_portfolio/stories.html#tests): real runs take over a minute. The passing ones took a few seconds. |
+| **My bug** duplicate jobs | [When the bug was mine](https://chaolin99.github.io/wei_portfolio/stories.html#my-bug): I traced it, cleaned it up, and now test for bursts. |
 
 ## Research
 
@@ -72,7 +72,7 @@ How large language models behave across cultures, in BYU's Social Technology & P
 
 <table>
   <tr><td><b>Languages</b></td><td>Python · TypeScript/JavaScript · SQL · Swift · Kotlin</td></tr>
-  <tr><td><b>AI &amp; ML</b></td><td>LLM agents over MCP · LLM evaluation · prompt engineering · PyTorch</td></tr>
+  <tr><td><b>AI &amp; ML</b></td><td>LLM agents over MCP · LLM evaluation · prompt engineering · PyTorch · Claude Code · Cursor</td></tr>
   <tr><td><b>Cloud &amp; infra</b></td><td>AWS · Docker · Terraform · PostgreSQL · REST/GraphQL APIs · CI/CD · Datadog · Git</td></tr>
 </table>
 
