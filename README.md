@@ -61,12 +61,14 @@ How large language models behave across cultures, in BYU's Social Technology & P
 
 ## Projects
 
-| Project | What it does |
-| :--- | :--- |
-| [**Lantern Floating Hawaiʻi**](https://chaolin99.github.io/lantern-floating-hawaii) | A sunset ocean with 200 floating paper lanterns, modeled on the Memorial Day ceremony at Ala Moana Beach. C++17 / OpenGL 4.1 with Gerstner waves, particle fire and smoke, GPU ripples and HDR bloom, built without image textures. |
-| [**Stock Prediction Dashboard**](https://chaolin99.github.io/market-forecasting-lab) | Next-day price prediction for five tech stocks, comparing classical, time-series and deep-learning models, with an offline dashboard. |
-| [**Cross-Cultural Communication Evaluation**](https://github.com/CHAOLIN99/cross_cultural_communication_senario_evaluation) | A neural probe on GPT-2 embeddings that detects cross-cultural norm violations (F1 0.85). |
-| [**Face Studio**](https://chaolin99.github.io/face_reco) | Local face counting and recognition with a Flask web UI and command-line tools. |
+Each one links to the live demo and to the evidence behind its numbers.
+
+| Project | What it does | Evidence |
+| :--- | :--- | :--- |
+| [**Lantern Floating Hawaiʻi**](https://chaolin99.github.io/lantern-floating-hawaii/) | A sunset ocean with 200 floating paper lanterns, modeled on the Memorial Day ceremony at Ala Moana Beach. C++17 / OpenGL 4.1 compiled to WebAssembly: Gerstner waves, particle fire and smoke, GPU ripples and HDR bloom, built without image textures. | [Code](https://github.com/CHAOLIN99/lantern-floating-hawaii) · [Report](https://github.com/CHAOLIN99/lantern-floating-hawaii/blob/main/docs/report.md) |
+| [**Candle Compass**](https://chaolin99.github.io/market-forecasting-lab/) | Calibrated up/down odds for US stocks, written for people new to investing. A model's odds reach the page only if they pass an honesty gate on unseen data; the current model does not, so the site says so and shows the base rate. | [Code](https://github.com/CHAOLIN99/market-forecasting-lab) · [Gate report](https://github.com/CHAOLIN99/market-forecasting-lab/blob/main/saved_models/kline/report.md) |
+| [**Face Studio**](https://chaolin99.github.io/face_reco/) | Face recognition that runs entirely in the browser: a distilled IResNet-18 (24 MB) matches 95.9% of true pairs on LFW with 2 false accepts in 2,983. Also a Flask app and command-line counters. | [Code](https://github.com/CHAOLIN99/face_reco) · [LFW evaluation](https://github.com/CHAOLIN99/face_reco/blob/main/docs/evaluation/students-2026-12.md) |
+| [**Cross-Cultural Norm-Violation Probe**](https://github.com/CHAOLIN99/cross-cultural-norm-violation-probe) | A probe on GPT-2 embeddings that predicts a GPT model's cross-cultural violation judgements: 0.96 accuracy once the speakers' demographics are in the text, against 0.84 for a template lookup. It does not carry over to unseen scenarios, and the README says why. | [Results](https://github.com/CHAOLIN99/cross-cultural-norm-violation-probe#results-mlp-probe-on-gpt-2-embeddings) |
 
 ## Toolkit
 
