@@ -12,11 +12,17 @@
 
 ## Aloha
 
+**Full Stack Engineer · LLM agents & ML evaluation · M.S. CS @ BYU (April 2027)**
+
 I studied computer science at **BYU–Hawaii** in Laie, on O'ahu, and I still carry the islands with me.
 
-Now I'm an **M.S. Computer Science** student at **Brigham Young University** (graduating April 2027) and a **Full Stack Engineer Intern at Pattern**, working on a TypeScript/PostgreSQL API, multi-tenant access control, and LLM agent tools over MCP. I like finding the real cause of a problem, then fixing it carefully so the people who depend on the system aren't hurt.
+Now I'm an **M.S. Computer Science** student at **Brigham Young University** (graduating April 2027) and this year I've been a **Full Stack Engineer Intern at Pattern**, working on a TypeScript/PostgreSQL API, multi-tenant access control, and LLM agent tools over MCP. I like finding the real cause of a problem, then fixing it carefully so the people who depend on the system aren't hurt.
 
-**Featured project: [Face Studio](https://chaolin99.github.io/face_reco/).** Face recognition that runs entirely in your browser: a model I distilled to 24 MB that scores 97.9% on LFW, and photos never leave the device.
+**Open to:** full-time new-grad Software Engineer, Full Stack Engineer, Machine Learning Engineer and AI Engineer roles starting mid-2027 · based in Provo, UT · open to relocation · [get in touch on LinkedIn](https://linkedin.com/in/wei-cheng-chao).
+
+**Featured projects**
+- **[Face Studio](https://chaolin99.github.io/face_reco/):** face recognition that runs entirely in your browser. I distilled the model to 24 MB; it scores 97.9% on LFW, and photos never leave the device.
+- **[Candle Compass](https://chaolin99.github.io/market-forecasting-lab/):** stock odds for beginners, shown only if a model beats the base rate on unseen data. Mine didn't, so the site says so.
 
 ## Reading the water
 
@@ -77,9 +83,12 @@ Each one links to the live demo and to the evidence behind its numbers.
 ## Toolkit
 
 <table>
+  <tr><td><b>Core</b></td><td><b>TypeScript · PostgreSQL · Python · PyTorch · LLM agents over MCP</b></td></tr>
   <tr><td><b>Languages</b></td><td>Python · TypeScript/JavaScript · SQL · Swift · Kotlin</td></tr>
-  <tr><td><b>AI &amp; ML</b></td><td>LLM agents over MCP · LLM evaluation · prompt engineering · PyTorch · Claude Code · Cursor</td></tr>
-  <tr><td><b>Cloud &amp; infra</b></td><td>AWS · Docker · Terraform · PostgreSQL · REST/GraphQL APIs · CI/CD · Datadog · Git</td></tr>
+  <tr><td><b>AI &amp; ML</b></td><td>LLM agents over MCP · LLM evaluation · model evaluation &amp; calibration · computer vision · knowledge distillation · ONNX · PyTorch · prompt engineering</td></tr>
+  <tr><td><b>Web &amp; APIs</b></td><td>React · Next.js · FastAPI · Flask · REST/GraphQL APIs</td></tr>
+  <tr><td><b>Cloud &amp; infra</b></td><td>AWS · Docker · Terraform · PostgreSQL · CI/CD · Datadog · Slurm (multi-GPU training) · Git</td></tr>
+  <tr><td><b>AI dev tools</b></td><td>Claude Code · Cursor</td></tr>
 </table>
 
 ## Tide chart
